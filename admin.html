@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMS Dashboard | Dr. Koushik Roy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased min-h-screen pb-24">
+
+    <header class="bg-slate-950 border-b border-slate-800 sticky top-0 z-50 shadow-md">
+        <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-amber-500 text-slate-950 p-2 rounded-xl font-bold"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <div>
+                    <h1 class="text-sm font-bold text-white tracking-tight">Portfolio Admin Panel</h1>
+                    <p class="text-xs text-slate-400">Dr. Koushik Roy | IIT Patna</p>
+                </div>
+            </div>
+            <button onclick="saveAllData()" class="bg-amber-500 text-slate-950 text-xs font-bold px-4 py-2.5 rounded-xl hover:bg-amber-400 transition flex items-center gap-2 cursor-pointer shadow-md">
+                <i class="fa-solid fa-floppy-disk"></i> Save All Changes
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 mt-8 space-y-8">
+        
+        <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm space-y-4">
+            <h2 class="text-base font-bold text-white flex items-center gap-2 border-b border-slate-800 pb-3">
+                <i class="fa-solid fa-id-card text-amber-500"></i> Primary Metadata
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-400">Full Name</label>
+                    <input type="text" id="meta-name" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-400">Designation</label>
+                    <input type="text" id="meta-designation" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                    <label class="text-xs font-semibold text-slate-400">Department</label>
+                    <input type="text" id="meta-department" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-400">Email Address</label>
+                    <input type="email" id="meta-email" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs font-semibold text-slate-400">Phone</label>
+                    <input type="text" id="meta-phone" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none">
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                    <label class="text-xs font-semibold text-slate-400">Office Address</label>
+                    <textarea id="meta-address" rows="3" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2.5 text-sm text-white focus:border-amber-500 focus:outline-none font-mono"></textarea>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm flex flex-col">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-user-graduate text-amber-500"></i> Academic Degrees</h2>
+                    <button onclick="addStringItem('edu-list')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Degree</button>
+                </div>
+                <div id="edu-list" class="space-y-2 flex-1"></div>
+            </section>
+
+            <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm flex flex-col">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-share-nodes text-amber-500"></i> Platform Profile Links</h2>
+                    <button onclick="addKeyValueItem('links-list', 'platform', 'url')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Profile Link</button>
+                </div>
+                <div id="links-list" class="space-y-2 flex-1"></div>
+            </section>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm flex flex-col">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-microscope text-amber-500"></i> Research Areas</h2>
+                    <button onclick="addStringItem('research-list')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Area</button>
+                </div>
+                <div id="research-list" class="space-y-2 flex-1"></div>
+            </section>
+
+            <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm flex flex-col">
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-graduation-cap text-amber-500"></i> UG Courses</h2>
+                    <button onclick="addStringItem('ug-list')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Course</button>
+                </div>
+                <div id="ug-list" class="space-y-2 flex-1"></div>
+            </section>
+        </div>
+
+        <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-book-open text-amber-500"></i> Postgraduate Level Courses</h2>
+                <button onclick="addStringItem('pg-list')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Course</button>
+            </div>
+            <div id="pg-list" class="space-y-2"></div>
+        </section>
+
+        <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm space-y-6">
+            <div>
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-building-columns text-amber-500"></i> Departmental Level Admin Duties</h2>
+                    <button onclick="addKeyValueItem('admin-dept-list', 'text', 'duration')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Entry</button>
+                </div>
+                <div id="admin-dept-list" class="space-y-2"></div>
+            </div>
+
+            <div>
+                <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                    <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-landmark text-amber-500"></i> Institute Level Admin Duties</h2>
+                    <button onclick="addKeyValueItem('admin-inst-list', 'text', 'duration')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Entry</button>
+                </div>
+                <div id="admin-inst-list" class="space-y-2"></div>
+            </div>
+        </section>
+
+        <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-scroll text-amber-500"></i> Journal Publications</h2>
+                <button onclick="addKeyValueItem('journals-list', 'title', 'meta')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Journal</button>
+            </div>
+            <div id="journals-list" class="space-y-3"></div>
+        </section>
+
+        <section class="bg-slate-950 rounded-2xl border border-slate-800 p-6 shadow-sm">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h2 class="text-sm font-bold text-white flex items-center gap-2"><i class="fa-solid fa-users-rectangle text-amber-500"></i> Conference Papers</h2>
+                <button onclick="addKeyValueItem('conferences-list', 'title', 'meta')" class="text-xs font-bold text-amber-500 hover:text-amber-400 transition cursor-pointer"><i class="fa-solid fa-plus"></i> Add Conference Paper</button>
+            </div>
+            <div id="conferences-list" class="space-y-3"></div>
+        </section>
+
+    </main>
+
+    <script>
+        // Local global state object
+        let databaseState = {};
+
+        async function fetchAdminDatabase() {
+            try {
+                const res = await fetch('/api/data');
+                if(!res.ok) throw new Error("Could not fetch configurations.");
+                databaseState = await res.json();
+                hydrateAdminForm();
+            } catch(e) {
+                alert("Session or authorization expired. Verification required.");
+                window.location.href = '/login.html';
+            }
+        }
+
+        function hydrateAdminForm() {
+            document.getElementById('meta-name').value = databaseState.name || '';
+            document.getElementById('meta-designation').value = databaseState.designation || '';
+            document.getElementById('meta-department').value = databaseState.department || '';
+            document.getElementById('meta-email').value = databaseState.email || '';
+            document.getElementById('meta-phone').value = databaseState.phone || '';
+            document.getElementById('meta-address').value = databaseState.address || '';
+
+            // Hydrate standard strings arrays
+            renderStringArray('edu-list', databaseState.education || []);
+            renderStringArray('research-list', databaseState.researchAreas || []);
+            renderStringArray('ug-list', databaseState.coursesUG || []);
+            renderStringArray('pg-list', databaseState.coursesPG || []);
+
+            // Hydrate complex structured arrays
+            renderKeyValueArray('links-list', databaseState.externalLinks || [], 'platform', 'url', 'e.g., LinkedIn, Google Scholar', 'https://...');
+            renderKeyValueArray('admin-dept-list', databaseState.adminDepartmental || [], 'text', 'duration', 'Duty/Role', 'Timeline');
+            renderKeyValueArray('admin-inst-list', databaseState.adminInstitute || [], 'text', 'duration', 'Duty/Role', 'Timeline');
+            renderKeyValueArray('journals-list', databaseState.journals || [], 'title', 'meta', 'Publication Title', 'Citation Details');
+            renderKeyValueArray('conferences-list', databaseState.conferences || [], 'title', 'meta', 'Paper Title', 'Conference Metrics');
+        }
+
+        function renderStringArray(containerId, data) {
+            const el = document.getElementById(containerId);
+            el.innerHTML = '';
+            data.forEach(val => el.appendChild(createStringInputRow(val)));
+        }
+
+        function createStringInputRow(val = '') {
+            const div = document.createElement('div');
+            div.className = "flex items-center gap-2 group-row";
+            div.innerHTML = `
+                <input type="text" value="${val.replace(/"/g, '&quot;')}" class="flex-1 bg-slate-900 border border-slate-800 rounded-lg p-2 text-xs text-white focus:border-amber-500 focus:outline-none array-item-string">
+                <button onclick="this.parentElement.remove()" class="bg-red-950 text-red-400 border border-red-900/50 p-2 rounded-lg hover:bg-red-900 hover:text-white transition text-xs cursor-pointer"><i class="fa-solid fa-trash-can"></i></button>
+            `;
+            return div;
+        }
+
+        function addStringItem(containerId) {
+            document.getElementById(containerId).appendChild(createStringInputRow());
+        }
+
+        function renderKeyValueArray(containerId, data, keyName, valName, keyPlaceholder, valPlaceholder) {
+            const el = document.getElementById(containerId);
+            el.innerHTML = '';
+            data.forEach(obj => {
+                el.appendChild(createKeyValueRow(obj[keyName], obj[valName], keyName, valName, keyPlaceholder, valPlaceholder));
+            });
+        }
+
+        function createKeyValueRow(kVal='', vVal='', keyName, valName, keyPlaceholder, valPlaceholder) {
+            const div = document.createElement('div');
+            div.className = "flex flex-col sm:flex-row gap-2 border border-slate-800 bg-slate-900/40 p-3 rounded-xl relative group-row align-start";
+            div.dataset.keyName = keyName;
+            div.dataset.valName = valName;
+            div.innerHTML = `
+                <div class="flex-1 space-y-1.5">
+                    <input type="text" placeholder="${keyPlaceholder}" value="${kVal.replace(/"/g, '&quot;')}" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2 text-xs text-white focus:border-amber-500 focus:outline-none row-key-input">
+                    <input type="text" placeholder="${valPlaceholder}" value="${vVal.replace(/"/g, '&quot;')}" class="w-full bg-slate-900 border border-slate-800 rounded-lg p-2 text-xs text-amber-500 font-mono focus:border-amber-500 focus:outline-none row-val-input">
+                </div>
+                <button onclick="this.parentElement.remove()" class="bg-red-950 text-red-400 border border-red-900/50 px-3 py-2 rounded-lg hover:bg-red-900 hover:text-white transition text-xs cursor-pointer self-start sm:self-center"><i class="fa-solid fa-trash-can"></i></button>
+            `;
+            return div;
+        }
+
+        function addKeyValueItem(containerId, keyName, valName) {
+            const el = document.getElementById(containerId);
+            el.appendChild(createKeyValueRow('', '', keyName, valName, 'Enter descriptive label...', 'Enter link string or timeline metrics...'));
+        }
+
+        async function saveAllData() {
+            const updatePayload = {
+                ...databaseState,
+                name: document.getElementById('meta-name').value,
+                designation: document.getElementById('meta-designation').value,
+                department: document.getElementById('meta-department').value,
+                email: document.getElementById('meta-email').value,
+                phone: document.getElementById('meta-phone').value,
+                address: document.getElementById('meta-address').value,
+                
+                // Read input arrays strings
+                education: Array.from(document.querySelectorAll('#edu-list .array-item-string')).map(i => i.value).filter(v => v.trim() !== ""),
+                researchAreas: Array.from(document.querySelectorAll('#research-list .array-item-string')).map(i => i.value).filter(v => v.trim() !== ""),
+                coursesUG: Array.from(document.querySelectorAll('#ug-list .array-item-string')).map(i => i.value).filter(v => v.trim() !== ""),
+                coursesPG: Array.from(document.querySelectorAll('#pg-list .array-item-string')).map(i => i.value).filter(v => v.trim() !== ""),
+                
+                // Parse structured object arrays
+                externalLinks: parseKeyValueContainer('links-list'),
+                adminDepartmental: parseKeyValueContainer('admin-dept-list'),
+                adminInstitute: parseKeyValueContainer('admin-inst-list'),
+                journals: parseKeyValueContainer('journals-list'),
+                conferences: parseKeyValueContainer('conferences-list')
+            };
+
+            try {
+                const res = await fetch('/api/save', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(updatePayload)
+                });
+                if(res.ok) {
+                    alert("Database file updated successfully!");
+                    fetchAdminDatabase();
+                } else {
+                    throw new Error("Authorization rejection.");
+                }
+            } catch(e) {
+                alert("Error writing database transaction to disk.");
+            }
+        }
+
+        function parseKeyValueContainer(containerId) {
+            return Array.from(document.getElementById(containerId).children).map(row => {
+                const kName = row.dataset.keyName;
+                const vName = row.dataset.valName;
+                return {
+                    [kName]: row.querySelector('.row-key-input').value,
+                    [vName]: row.querySelector('.row-val-input').value
+                };
+            }).filter(item => Object.values(item).some(val => val.trim() !== ""));
+        }
+
+        window.addEventListener('DOMContentLoaded', fetchAdminDatabase);
+    </script>
+</body>
+</html>

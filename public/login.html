@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMS Access Verification | Dr. Koushik Roy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-2xl space-y-6">
+        
+        <div class="text-center space-y-2">
+            <div class="w-12 h-12 bg-amber-500 text-slate-950 rounded-xl flex items-center justify-center text-xl font-bold mx-auto shadow-md shadow-amber-500/10">
+                <i class="fa-solid fa-lock"></i>
+            </div>
+            <div>
+                <h1 class="text-lg font-bold text-white tracking-tight">System Authentication</h1>
+                <p class="text-xs text-slate-400">Dr. Koushik Roy Portfolio CMS</p>
+            </div>
+        </div>
+
+        <div id="error-alert" class="hidden bg-red-950/50 border border-red-900/50 text-red-400 p-3 rounded-xl text-xs flex items-center gap-2.5">
+            <i class="fa-solid fa-triangle-exclamation text-sm"></i>
+            <span id="error-message">Invalid master password credential access.</span>
+        </div>
+
+        <form onsubmit="executeAuthenticationRequest(event)" class="space-y-4">
+            <div class="space-y-1.5">
+                <label for="password-field" class="text-xs font-semibold text-slate-400 flex justify-between items-center">
+                    <span>Master Admin Password</span>
+                    <span class="text-[10px] text-slate-500 font-mono">Server Checked</span>
+                </label>
+                <div class="relative">
+                    <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-500 text-xs">
+                        <i class="fa-solid fa-key"></i>
+                    </span>
+                    <input 
+                        type="password" 
+                        id="password-field" 
+                        required
+                        placeholder="••••••••••••••••" 
+                        class="w-full bg-slate-950 border border-slate-800 rounded-xl py-2.5 pl-10 pr-4 text-sm text-white placeholder-slate-700 focus:border-amber-500 focus:outline-none transition font-mono"
+                    >
+                </div>
+            </div>
+
+            <button 
+                type="submit" 
+                class="w-full bg-amber-500 text-slate-950 font-bold text-sm py-2.5 rounded-xl hover:bg-amber-400 transition cursor-pointer shadow-md flex items-center justify-center gap-2"
+            >
+                Verify Credentials <i class="fa-solid fa-arrow-right text-xs"></i>
+            </button>
+        </form>
+
+        <div class="text-center pt-2">
+            <a href="index.html" class="text-xs font-medium text-slate-500 hover:text-slate-400 transition inline-flex items-center gap-1.5">
+                <i class="fa-solid fa-arrow-left text-[10px]"></i> Return to Public Site
+            </a>
+        </div>
+    </div>
+
+    <script>
+        async function executeAuthenticationRequest(event) {
+            event.preventDefault();
+            
+            const passwordInput = document.getElementById('password-field').value;
+            const errorAlert = document.getElementById('error-alert');
+            const errorMessage = document.getElementById('error-message');
+            
+            // Clear alert state
+            errorAlert.classList.add('hidden');
+
+            try {
+                const response = await fetch('/api/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ password: passwordInput })
+                });
+
+                if (response.ok) {
+                    // Authentication verified, route into CMS Control Desk
+                    window.location.href = '/admin.html';
+                } else {
+                    const errorText = await response.text();
+                    throw new Error(errorText || 'Authentication failed.');
+                }
+            } catch (err) {
+                // Show clean custom exception errors
+                errorMessage.innerText = err.message;
+                errorAlert.classList.remove('hidden');
+                document.getElementById('password-field').value = '';
+                document.getElementById('password-field').focus();
+            }
+        }
+    </script>
+</body>
+</html>

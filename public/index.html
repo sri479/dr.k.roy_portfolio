@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Koushik Roy | IIT Patna</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased opacity-0 transition-opacity duration-300" id="body-render">
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-lg font-bold text-slate-900 tracking-tight" id="nav-name">Dr. Koushik Roy</a>
+            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-amber-600 transition">About</a>
+                <a href="#experience" class="hover:text-amber-600 transition">Experience</a>
+                <a href="#publications" class="hover:text-amber-600 transition">Publications</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="about" class="max-w-6xl mx-auto px-4 pt-16 pb-12 grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+        <div class="md:col-span-2 space-y-5">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-700 bg-amber-100 px-3 py-1 rounded-full" id="hero-designation">
+                    Assistant Professor
+                </span>
+            </div>
+            
+            <h1 class="text-4xl md:text-5xl font-black text-slate-900 leading-tight" id="hero-name">Dr. Koushik Roy</h1>
+            
+            <div class="text-lg font-medium text-slate-700" id="hero-department">
+                Department of Civil & Environmental Engineering
+            </div>
+
+            <div class="flex flex-wrap gap-2 text-xs font-semibold text-slate-600" id="hero-education">
+                </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 pt-2 text-sm font-medium text-slate-700">
+                <div class="flex items-center gap-3 border-l-4 border-amber-500 pl-4 bg-white p-3 rounded-r-xl shadow-xs">
+                    <i class="fa-solid fa-envelope text-amber-500 w-4"></i> 
+                    <a href="#" id="hero-email" class="hover:text-amber-600 transition"></a>
+                </div>
+                <div class="flex items-center gap-3 border-l-4 border-amber-500 pl-4 bg-white p-3 rounded-r-xl shadow-xs">
+                    <i class="fa-solid fa-phone text-amber-500 w-4"></i> 
+                    <span id="hero-phone"></span>
+                </div>
+            </div>
+
+            <div class="pt-2">
+                <a href="#publications" class="bg-slate-900 text-white text-sm font-medium px-6 py-3 rounded-xl hover:bg-slate-800 transition shadow-sm inline-flex items-center gap-2">
+                    <i class="fa-solid fa-book-open"></i> View Publications
+                </a>
+            </div>
+        </div>
+
+        <div class="flex justify-center md:justify-end">
+            <img src="profile.jpg" alt="Dr. Koushik Roy" class="w-64 h-64 object-cover rounded-2xl shadow-xl border-4 border-white bg-slate-200">
+        </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-8 flex items-center gap-2">
+            <i class="fa-solid fa-microscope text-amber-600"></i> Research Areas
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="research-container"></div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-8 flex items-center gap-2">
+            <i class="fa-solid fa-chalkboard-user text-amber-600"></i> Courses Taught at IITP
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">Undergraduate Level Courses</h3>
+                <ul class="space-y-2.5 text-sm text-slate-600" id="ug-courses-container"></ul>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">Postgraduate Level Courses</h3>
+                <ul class="space-y-2.5 text-sm text-slate-600" id="pg-courses-container"></ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-briefcase text-amber-600"></i> Professional Experience
+        </h2>
+        <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-4" id="experience-container"></div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-8 flex items-center gap-2">
+            <i class="fa-solid fa-building-columns text-amber-600"></i> Administrative Experience
+        </h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="space-y-4">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1.5 rounded-md inline-block">Departmental Level</h3>
+                <ul class="space-y-3 text-xs text-slate-600 bg-white p-5 rounded-2xl border border-slate-100 shadow-xs" id="admin-dept-container"></ul>
+            </div>
+            <div class="space-y-4">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 bg-slate-100 px-3 py-1.5 rounded-md inline-block">Institute Level</h3>
+                <ul class="space-y-3 text-xs text-slate-600 bg-white p-5 rounded-2xl border border-slate-100 shadow-xs" id="admin-inst-container"></ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-8 flex items-center gap-2">
+            <i class="fa-solid fa-trophy text-amber-600"></i> Awards & Honours
+        </h2>
+        <div class="space-y-4" id="awards-container"></div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+            <i class="fa-solid fa-id-card text-amber-600"></i> Member of Professional Bodies
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="prof-bodies-container"></div>
+    </section>
+
+    <section id="publications" class="max-w-6xl mx-auto px-4 py-12 border-t border-slate-200">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-book-bookmark text-amber-600"></i> Journal Publications
+                </h2>
+                <div id="visible-journals-container" class="space-y-4"></div>
+                
+                <details class="group mt-4" id="journals-details">
+                    <summary class="list-none cursor-pointer text-center text-sm font-semibold text-amber-600 hover:text-amber-700 transition py-3 bg-amber-50 rounded-xl group-open:hidden">
+                        View More Journals <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                    </summary>
+                    <div id="hidden-journals-container" class="space-y-4 mt-4"></div>
+                    <summary class="list-none cursor-pointer text-center text-sm font-semibold text-slate-500 hover:text-slate-600 transition py-3 mt-4 bg-slate-100 rounded-xl hidden group-open:block">
+                        Show Less <i class="fa-solid fa-chevron-up ml-1 text-xs"></i>
+                    </summary>
+                </details>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-users text-amber-600"></i> Conference Papers
+                </h2>
+                <div id="visible-conferences-container" class="space-y-4"></div>
+                
+                <details class="group mt-4" id="conferences-details">
+                    <summary class="list-none cursor-pointer text-center text-sm font-semibold text-amber-600 hover:text-amber-700 transition py-3 bg-amber-50 rounded-xl group-open:hidden">
+                        View More Conferences <i class="fa-solid fa-chevron-down ml-1 text-xs"></i>
+                    </summary>
+                    <div id="hidden-conferences-container" class="space-y-4 mt-4"></div>
+                    <summary class="list-none cursor-pointer text-center text-sm font-semibold text-slate-500 hover:text-slate-600 transition py-3 mt-4 bg-slate-100 rounded-xl hidden group-open:block">
+                        Show Less <i class="fa-solid fa-chevron-up ml-1 text-xs"></i>
+                    </summary>
+                </details>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white mt-12">
+        <div class="max-w-6xl mx-auto px-4 py-12 flex flex-col md:flex-row items-center justify-between gap-8">
+            
+            <div class="space-y-2 text-center md:text-left">
+                <h2 class="text-xl font-bold text-white" id="footer-name">Dr. Koushik Roy</h2>
+                <p class="text-sm text-slate-400" id="footer-department">Department of Civil & Environmental Engineering</p>
+                <div class="pt-3 flex gap-4 justify-center md:justify-start text-xl" id="footer-links-container">
+                    </div>
+            </div>
+
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-lg min-w-[280px]">
+                <div class="flex items-start gap-4">
+                    <div class="mt-1 bg-slate-700 p-2 rounded-lg text-amber-500">
+                        <i class="fa-solid fa-location-dot w-5 h-5 flex items-center justify-center"></i>
+                    </div>
+                    <div class="text-sm text-slate-300 leading-relaxed font-medium" id="footer-address"></div>
+                </div>
+            </div>
+
+        </div>
+        <div class="max-w-6xl mx-auto px-4 py-6 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 <span id="copyright-name">Dr. Koushik Roy</span>. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        async function initializePortfolio() {
+            try {
+                const response = await fetch('/api/data');
+                if (!response.ok) throw new Error('Failed to retrieve core database records.');
+                const db = await response.json();
+
+                // Hydrate Identity Fields
+                document.getElementById('nav-name').innerText = db.name;
+                document.getElementById('hero-name').innerText = db.name;
+                document.getElementById('footer-name').innerText = db.name;
+                document.getElementById('copyright-name').innerText = db.name;
+                document.getElementById('hero-designation').innerText = db.designation;
+                document.getElementById('hero-department').innerText = db.department;
+                document.getElementById('footer-department').innerText = db.department;
+                
+                document.getElementById('hero-email').innerText = db.email;
+                document.getElementById('hero-email').href = `mailto:${db.email}`;
+                document.getElementById('hero-phone').innerText = db.phone;
+                document.getElementById('footer-address').innerHTML = db.address.replace(/\n/g, '<br>');
+
+                // Dynamic Education Badges Engine
+                const eduContainer = document.getElementById('hero-education');
+                eduContainer.innerHTML = '';
+                (db.education || []).forEach(edu => {
+                    eduContainer.innerHTML += `<span class="bg-slate-200/80 text-slate-700 border border-slate-300/40 px-2.5 py-1 rounded-md shadow-2xs">${edu}</span>`;
+                });
+
+                // Dynamic Profile Links Loop Engine
+                const linksContainer = document.getElementById('footer-links-container');
+                linksContainer.innerHTML = '';
+                (db.externalLinks || []).forEach(item => {
+                    if(!item.url || item.url.trim() === '') return;
+                    
+                    let iconClass = 'fa-link';
+                    if(item.platform.toLowerCase().includes('scholar')) iconClass = 'fa-google-scholar';
+                    if(item.platform.toLowerCase().includes('linkedin')) iconClass = 'fa-linkedin';
+                    
+                    linksContainer.innerHTML += `
+                        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-amber-500 transition" title="${item.platform}">
+                            <i class="${iconClass === 'fa-link' ? 'fa-solid' : 'fa-brands'} ${iconClass}"></i>
+                        </a>`;
+                });
+
+                // Icons configuration map for Research Areas
+                const coreIcons = ['fa-wave-square', 'fa-shield-halved', 'fa-mountain', 'fa-flask', 'fa-house-crack', 'fa-calculator'];
+                const researchContainer = document.getElementById('research-container');
+                db.researchAreas.forEach((area, index) => {
+                    const currentIcon = coreIcons[index % coreIcons.length];
+                    researchContainer.innerHTML += `
+                        <div class="bg-white p-5 rounded-xl border border-slate-100 shadow-xs flex items-center gap-3">
+                            <div class="text-amber-600 bg-amber-50 p-2.5 rounded-lg"><i class="fa-solid ${currentIcon}"></i></div>
+                            <span class="font-semibold text-slate-800 text-sm">${area}</span>
+                        </div>
+                    `;
+                });
+
+                // Hydrate Courses
+                const ugContainer = document.getElementById('ug-courses-container');
+                db.coursesUG.forEach((course, index) => {
+                    ugContainer.innerHTML += `<li class="flex gap-2"><span class="font-mono text-amber-600 font-bold">${index + 1}.</span> ${course}</li>`;
+                });
+
+                const pgContainer = document.getElementById('pg-courses-container');
+                db.coursesPG.forEach((course, index) => {
+                    pgContainer.innerHTML += `<li class="flex gap-2"><span class="font-mono text-amber-600 font-bold">${db.coursesUG.length + index + 1}.</span> ${course}</li>`;
+                });
+
+                // Hydrate Experience
+                const expContainer = document.getElementById('experience-container');
+                db.professionalExperience.forEach(job => {
+                    expContainer.innerHTML += `
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-4 last:border-b-0 last:pb-0">
+                            <div>
+                                <h3 class="font-bold text-slate-900 text-base">${job.role}</h3>
+                                <p class="text-sm text-slate-600">${job.organization}</p>
+                            </div>
+                            <span class="text-xs font-semibold text-amber-700 bg-amber-50 px-3 py-1 rounded-full whitespace-nowrap self-start sm:self-center">
+                                ${job.duration}
+                            </span>
+                        </div>
+                    `;
+                });
+
+                // Hydrate Admin Responsibilities
+                const deptContainer = document.getElementById('admin-dept-container');
+                db.adminDepartmental.forEach(item => {
+                    deptContainer.innerHTML += `
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle text-[6px] text-amber-500 mt-1.5"></i> 
+                            <span>${item.text} <span class="text-slate-400 font-medium">(${item.duration})</span></span>
+                        </li>`;
+                });
+
+                const instContainer = document.getElementById('admin-inst-container');
+                db.adminInstitute.forEach(item => {
+                    instContainer.innerHTML += `
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-circle text-[6px] text-amber-500 mt-1.5"></i> 
+                            <span>${item.text} <span class="text-slate-400 font-medium">(${item.duration})</span></span>
+                        </li>`;
+                });
+
+                // Hydrate Awards
+                const awardsContainer = document.getElementById('awards-container');
+                db.awards.forEach(item => {
+                    awardsContainer.innerHTML += `
+                        <div class="bg-white p-5 rounded-xl border border-slate-100 shadow-xs text-sm">
+                            <p class="text-slate-800 font-semibold">${item.title}</p>
+                            <p class="text-xs text-slate-500 mt-1">${item.details}</p>
+                        </div>`;
+                });
+
+                // Hydrate Professional Bodies
+                const pbContainer = document.getElementById('prof-bodies-container');
+                db.professionalBodies.forEach(item => {
+                    pbContainer.innerHTML += `
+                        <div class="bg-white p-5 rounded-xl border border-slate-100 shadow-xs flex items-start gap-3">
+                            <div class="text-amber-600 mt-0.5"><i class="fa-solid fa-circle-check"></i></div>
+                            <p class="text-sm text-slate-700">${item.text} <span class="text-slate-400 font-medium text-xs">(${item.timeline})</span></p>
+                        </div>`;
+                });
+
+                // Helper Function for Publications Arrays
+                function processPublications(itemsArray, visibleId, hiddenId, detailsId) {
+                    const visibleDiv = document.getElementById(visibleId);
+                    const hiddenDiv = document.getElementById(hiddenId);
+                    
+                    const chronological = [...itemsArray].reverse();
+                    
+                    if(chronological.length <= 6) {
+                        document.getElementById(detailsId).classList.add('hidden');
+                    }
+
+                    chronological.forEach((item, index) => {
+                        const template = `
+                            <div class="bg-white p-5 rounded-xl border border-slate-100 shadow-xs text-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
+                                <p class="text-slate-800 font-medium">${item.title}</p>
+                                <p class="text-xs text-amber-600 mt-2 font-mono">${item.meta}</p>
+                            </div>`;
+                        if (index < 6) {
+                            visibleDiv.innerHTML += template;
+                        } else {
+                            hiddenDiv.innerHTML += template;
+                        }
+                    });
+                }
+
+                processPublications(db.journals, 'visible-journals-container', 'hidden-journals-container', 'journals-details');
+                processPublications(db.conferences, 'visible-conferences-container', 'hidden-conferences-container', 'conferences-details');
+
+                // Reveal view safely
+                document.getElementById('body-render').classList.remove('opacity-0');
+
+            } catch (err) {
+                console.error("Critical Runtime Error hydration failed:", err);
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', initializePortfolio);
+    </script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+{
+  "name": "Dr. Koushik Roy",
+  "designation": "Assistant Professor",
+  "department": "Department of Civil & Environmental Engineering",
+  "email": "koushik@iitp.ac.in",
+  "phone": "+91 6115 233 197",
+  "address": "Room - 123, Block - 6\nIIT Patna, Bihta\nIndia - 801103",
+  "education": [
+    "Ph.D. (IIT Kanpur, 2015)",
+    "M.Tech. (IIT Roorkee, 2010)",
+    "B.E. (BESU, Shibpur, 2008)"
+  ],
+  "externalLinks": [
+    { "platform": "LinkedIn", "url": "https://www.linkedin.com/in/dr-koushik-roy-2b87768a" }
+  ],
+  "researchAreas": [
+    "Structural Health Monitoring",
+    "Vibration Control",
+    "Soil-Structure Interaction",
+    "Structural Experimentation",
+    "Earthquake Engineering",
+    "Stochastic Structural Dynamics"
+  ],
+  "coursesUG": [
+    "Engineering Drawing",
+    "Engineering Mechanics",
+    "Structural Mechanics",
+    "Numerical Methods for Civil Engineering",
+    "Infrastructure Planning, Management and Evaluation",
+    "Construction Planning and Management",
+    "Design Studio"
+  ],
+  "coursesPG": [
+    "Advanced Engineering Mathematics",
+    "Finite Element Methods",
+    "Construction Technology and Management",
+    "Earthquake Resistant Design of Structures",
+    "Structural Dynamics",
+    "Civil Engineering Design",
+    "Advanced Structural Design",
+    "Theory of Plates and Shells"
+  ],
+  "professionalExperience": [
+    {
+      "role": "Project Engineer",
+      "organization": "Smart Materials, Structures and Systems Laboratory, Department of Mechanical Engineering, IIT Kanpur",
+      "duration": "Oct 2014 – Apr 2015"
+    }
+  ],
+  "adminDepartmental": [
+    {
+      "text": "Departmental CAD laboratory in-charge",
+      "duration": "Aug 2015 – Jan 2019"
+    },
+    {
+      "text": "Faculty in-charge, Ranking",
+      "duration": "Jan 2016 - Jan 2018"
+    },
+    {
+      "text": "Member of departmental purchase committee",
+      "duration": "Jan 2016 – Mar 2018 & Apr 2020 – May 2022"
+    },
+    {
+      "text": "Member of departmental academic program committee",
+      "duration": "Feb 2016 – Feb 2018, Jul 2022 – present"
+    },
+    {
+      "text": "Faculty-In-Charge, Departmental Lecture Room",
+      "duration": "Aug 2015 – Jan 2019"
+    },
+    {
+      "text": "Faculty Advisor, MTech (Civil) students",
+      "duration": "2016-2018 batch"
+    },
+    {
+      "text": "Faculty Advisor, MTech by Research Programme",
+      "duration": "Jul 2017 – Jul 2022"
+    },
+    {
+      "text": "Faculty in-charge, Departmental Website",
+      "duration": "Jan 2019 – Feb 2021"
+    },
+    {
+      "text": "Laboratory in-Charge, Structural Engineering Laboratory",
+      "duration": "Mar 2021 – Feb 2023"
+    },
+    {
+      "text": "Faculty Advisor, MTech (STR) students",
+      "duration": "2022-2024 batch"
+    },
+    {
+      "text": "Faculty Advisor, BTech-MTech Dual Degree (STR) students",
+      "duration": "2023-2028 batch"
+    },
+    {
+      "text": "Associate In-charge, Centre for Earthquake Engineering Research",
+      "duration": "May 2017 – Dec 2020 & Jan 2023 onwards"
+    }
+  ],
+  "adminInstitute": [
+    {
+      "text": "NSS Program officer",
+      "duration": "Jan 2016 – Apr 2017"
+    },
+    {
+      "text": "Member (sports), Wellness Center",
+      "duration": "Jan 2016 – Mar 2017"
+    },
+    {
+      "text": "Professor in-charge of PG programs",
+      "duration": "Apr 2019 – Oct 2021"
+    },
+    {
+      "text": "Professor in-charge of UG programs",
+      "duration": "Mar 2017 – Apr 2019"
+    },
+    {
+      "text": "Chairman, Orientation and Induction Program committee",
+      "duration": "in 2017 & 2018"
+    },
+    {
+      "text": "Senate Member, IIT Patna",
+      "duration": "Oct 2017 – Oct 2021"
+    },
+    {
+      "text": "Member, Institute Convocation committee",
+      "duration": "2017, 2018, 2019 & 2022"
+    },
+    {
+      "text": "Chairman, Stock verification committee (Sports Section & Physics Dept.)",
+      "duration": "2018 & 2019, 2022"
+    },
+    {
+      "text": "Member, shortlisting committee (screening of applications), TIH IIT Patna",
+      "duration": "Aug 2021"
+    },
+    {
+      "text": "Member, Convocation, Pandal Committee",
+      "duration": "Dec 2022"
+    }
+  ],
+  "awards": [
+    {
+      "title": "Conference Chair",
+      "details": "ISSS National Conference on MEMS, Smart Materials, Structures and Systems, IIT Kanpur, India (Sep 28–30, 2016)"
+    },
+    {
+      "title": "Awarded with DAAD (Deutscher Akademischer Austausch Dienst) Fellow",
+      "details": "Master Sandwich Program (MSP 2009) to pursue master's thesis in KIT, Germany (Sep 2009 – May 2010)"
+    },
+    {
+      "title": "Represented Third Batch from India",
+      "details": "The Youth-Exchange Project with Asia-Oceania and North America (Kizuna Project) after Fukushima disaster, Japan International Cooperation Center, Japan (Feb 4–13, 2013)"
+    },
+    {
+      "title": "Received Research Grant from UK-India Education and Research Initiative (UKIERI)",
+      "details": "Research on Integrated Sensing, Monitoring and Healing for Complex Autonomous Systems, Department of Automatic Control and Systems Engineering, The University of Sheffield, United Kingdom (Jun 10–14, 2013)"
+    },
+    {
+      "title": "Awarded Funding from Resources and Alumni, IIT Kanpur",
+      "details": "To attend 15th WCEE in Lisbon, Portugal, and 6th International Conference on Scalable Uncertainty Management (SUM 2012) in Marburg, Germany (Sep 17–28, 2012)"
+    },
+    {
+      "title": "Received Funding from Kitakyushu Foundation for the Advancement of Industry Science and Technology, Japan",
+      "details": "To attend International Federation of Automatic Control (IFAC) workshop on Automation in the Mining, Mineral and Metal Industries (MMM 2012) in Nagaragawa, Gifu, Japan (Sep 10–12, 2012)"
+    },
+    {
+      "title": "Chaired Session at Indo-UK Student Workshop",
+      "details": "Workshop on Structural Health Monitoring and Optimization, Department of Mechanical Engineering, IIT Kanpur, U.P., India (Oct 02–04, 2012)"
+    },
+    {
+      "title": "Participated in Joint Research Program on Bridge Diagnosis System",
+      "details": "Graduate School of Information, Production and Systems, Waseda University, Kitakyushu Science and Research Park, Fukuoka, Japan (Dec 03–27, 2011)"
+    }
+  ],
+  "professionalBodies": [
+    {
+      "text": "Member, Task Force, Housing for All Scheme, Ministry of Housing and Urban Poverty Alleviation, Govt. of India",
+      "timeline": "2015-'16"
+    },
+    {
+      "text": "Expert member on Structural Engineering, State Technical Agency, Pradhan Mantri Gram Sadak Yojana",
+      "timeline": "2020"
+    },
+    {
+      "text": "Lifetime member (LM 1004) of Indian Society of Earthquake Technology",
+      "timeline": "Reg. No. 845/64-65"
+    }
+  ],
+  "journals": [
+    {
+      "title": "Fundamental Mode Shape and its Derivative in Structural Damage Localization",
+      "meta": "Roy, K. and Ray-Chaudhuri, S. (2013) • Journal of Sound and Vibration, 332 (21), 5584-5593"
+    },
+    {
+      "title": "ARX Model-based Damage Sensitive Features for Structural Damage Localization using Output-only Measurements",
+      "meta": "Roy, K., Bhattacharya, B. and Ray-Chaudhuri, S. (2015) • Journal of Sound and Vibration, 349, 99 – 122"
+    },
+    {
+      "title": "Tuned-liquid-column ball-damper for seismic vibration control",
+      "meta": "Gur, S., Roy K. and Mishra, S. K. (2015) • Structural Control and Health Monitoring, 22(11), 1325–1342"
+    },
+    {
+      "title": "Response of Bridges Isolated by Shape Memory–Alloy Rubber Bearing",
+      "meta": "Mishra, S. K., Gur, S., Roy, K. and Chakraborty, S. (2015) • Journal of Bridge Engineering (ASCE), 21(3) 04015071"
+    },
+    {
+      "title": "Stochastic Seismic Response of Buildings with Shape-Memory-Alloy Dampers",
+      "meta": "Gur, S., Roy K. and Mishra, S. K. (2016) • Mechanical Systems and Signal Processing, 72-73, 642-659"
+    },
+    {
+      "title": "Design of re-centering spring for flat sliding base isolation system: Theory and a numerical study",
+      "meta": "Chakraborty, S., Roy, K. and Ray-Chaudhuri, S. (2016) • Engineering Structures, 126, 66 – 77"
+    },
+    {
+      "title": "Structural Damage Identification using Mode Shape Slope and Curvature",
+      "meta": "Roy, K. (2017) • Journal of Engineering Mechanics (ASCE), 143(9): 04017110"
+    },
+    {
+      "title": "Response surface-based structural damage identification using dynamic responses",
+      "meta": "Anjneya, K. and Roy K. (2021) • Structures, 29, 1047-1058"
+    },
+    {
+      "title": "Fundamental Mode Shape-based Structural Damage Quantification via Spectral Element Method",
+      "meta": "Chaudhary, P. K., Anjneya, K. and Roy, K. (2021) • Journal of Engineering Mechanics (ASCE), 147(11): 04021091"
+    },
+    {
+      "title": "Acceleration time history dataset for a 3D miniature model of a shear building with structural damage",
+      "meta": "Anjneya, K. and Roy K. (2021) • Data in Brief, 38: 107337"
+    },
+    {
+      "title": "A state-of-the-art review on FRF-based structural damage detection: Development in last two decades and way forward",
+      "meta": "Das, S. and Roy, K. (2022) • International Journal of Structural Stability and Dynamics, 22(2): 2230001"
+    },
+    {
+      "title": "Seismic performance assessment of adjacent building structures connected with superelastic SMA damper and comparison with yield damper",
+      "meta": "Gur, S., Roy, K. and Singh, P. (2022) • Structural Control and Health Monitoring, 29(5): e2926"
+    },
+    {
+      "title": "Perturbation Approach for Damage Localization in Beam-type Structures: Analytical, Experimental and Numerical Exposition",
+      "meta": "Faridi, M. A., Roy, K. and Singhal, V. (2022) • Journal of Structural Integrity and Maintenance, 8(2): 111-120"
+    },
+    {
+      "title": "Structural damage quantification in shear buildings using mode shape slope ratio",
+      "meta": "Roy, K. (2023) • Structural Health Monitoring, 22(4): 2346-2359"
+    },
+    {
+      "title": "Application of Bridge Weigh-in-Motion system in Bridge Health Monitoring: A state-of-the-art review",
+      "meta": "Paul, D. and Roy, K. (2023) • Structural Health Monitoring, 22(6): 4194-4232"
+    },
+    {
+      "title": "Performance assessment of time-domain damage indicators based on output-only measurements and Poincaré map: A comparative review on nonlinear structures",
+      "meta": "Ganguly, S. and Roy, K. (2023) • Measurement, 216, 112847"
+    },
+    {
+      "title": "Propagation of material uncertainty in modal parameters and its influence in damage quantification of shear buildings",
+      "meta": "Das, S. and Roy, K. (2023) • Probabilistic Engineering Mechanics, 74: 103539"
+    },
+    {
+      "title": "Using limited roving sensors to monitor bridge subjected to random traffic load",
+      "meta": "Faridi, M. A., Kuncham, E., Roy, K. and Singhal, V. (2024) • Journal of Civil Structural Health Monitoring, 14, 693–710"
+    },
+    {
+      "title": "Damage quantification in beam-type structures using modal curvature ratio",
+      "meta": "Faridi, M. A., Roy, K. and Singhal, V. (2024) • Innovative Infrastructure Solutions, 9 (44)"
+    },
+    {
+      "title": "Application of Covariance statistical method for damage identification on railway truss bridge using acceleration response: Experimental and numerical validation",
+      "meta": "Faridi, M. A., Roy, K. and Singhal, V. (2024) • Structural Health Monitoring, 23 (6), 3883-3903"
+    },
+    {
+      "title": "Forced Vibration Analysis using ‘Elmer’ FEM Package to Develop Poincaré Map and Correlation Method-based Damage Indicators",
+      "meta": "Ganguly, S. and Roy, K. (2024) • Journal of Engineering Research (Accepted)"
+    },
+    {
+      "title": "Frequency response function-based closed-form expression for multi-damage quantification and its application on shear buildings",
+      "meta": "Das, S. and Roy, K. (2024) • Mechanical Systems and Signal Processing, 216, 111454"
+    },
+    {
+      "title": "Damage quantification using spectral response of a multi-degree-of-freedom system with spatial and temporal stiffness variations: Application to shear-type frames",
+      "meta": "Ganguly, S. and Roy, K. (2025) • Measurement, 242(E), 116109"
+    }
+  ],
+  "conferences": [
+    {
+      "title": "Autoregressive Model for Structural Condition Assessment in Presence of Parametric Uncertainty",
+      "meta": "Roy, K. and Ray-Chaudhuri, S. (2012) • ISEUSAM 2012, BESU, Shibpur, India, Jan 3–5, 2012"
+    },
+    {
+      "title": "Comparative Study of Various Vibration-based Structural Damage Detection Techniques",
+      "meta": "Roy, K. and Ray-Chaudhuri, S. (2012) • APSSRA 2012, NUS, Singapore, March 23–25, 2012"
+    },
+    {
+      "title": "Damage Detection of Bridge Using Wireless Sensors",
+      "meta": "Roy, K., Ogai, H., Bhattacharya, B., Ray-Chaudhuri, S and Qin, J. (2012) • IFAC MMM 2012, Gifu, Japan, Sept 10–12, 2012"
+    },
+    {
+      "title": "On development of a new seismic base isolation system",
+      "meta": "Chakraborty, S., Roy, K., Chinta, C., and Ray-Chaudhuri, S. (2012) • SUM 2012, Marburg, Germany, Sept 17–19, 2012"
+    },
+    {
+      "title": "Effect of Soil-Structure Interaction on Identified Modal Parameters and Damage Localization",
+      "meta": "Roy K., Panikkaveettil, H., Ray-Chaudhuri, S and Raychowdhury, P. (2012) • WCEE 2012, Lisbon, Portugal, Sept 24–28, 2012"
+    },
+    {
+      "title": "Damage Characterization in Frame Structures Using Output-Only Modal and Feature-Based Techniques",
+      "meta": "Panikkaveettil, H., Roy, K. and Ray-Chaudhuri, S. (2014) • IFAC ACODS 2014, IIT Kanpur, India, March 13–15, 2014"
+    },
+    {
+      "title": "A novel bridge structure damage diagnosis algorithm based on statistical pattern recognition",
+      "meta": "Xiao, H., Lu, C., Ogai, H. and Roy, K. (2014) • SICE Annual Conference (IEEE), Sapporo, Japan, Sept 9-12, 2014"
+    },
+    {
+      "title": "Fundamental Mode Shape in Structural Damage Quantification",
+      "meta": "Roy, K. and Ray-Chaudhuri, S. (2014) • SEE 2014, IIT Roorkee, India, Dec 11–13, 2014"
+    },
+    {
+      "title": "Fundamental Mode Shape to Localize Delamination in Cantilever Composite Plates using Laser Doppler Vibrometer",
+      "meta": "Roy, K., Agrawal, S., Bhattacharya, B. and Ray-Chaudhuri, S. (2014) • SEC2014, IIT Delhi, India, Dec 22–24, 2014"
+    },
+    {
+      "title": "Performance of Various Vibration-Based Output-only Techniques In Structural Modal Identification",
+      "meta": "Roy, K. and Ray-Chaudhuri, S. (2016) • ISSS National Conference, IIT Kanpur, India, Sept 28–30, 2016"
+    },
+    {
+      "title": "Modal parameter-based Damage Identification in Cylindrical Pipe using Dynamic Response",
+      "meta": "Gaurav, K., Sonam, K., Singhal, V. and Roy, K. (2017) • EURODYN 2017, Rome, Italy, Sept 10–13, 2017"
+    },
+    {
+      "title": "Behavior of Elevated Liquid Storage Tank under Near Fault Earthquakes",
+      "meta": "Roy, K., Gur, S. and Mishra, S. K. (2017) • 19th ICEGSE, Boston (USA), April 24 - 25, 2017"
+    },
+    {
+      "title": "A Closed-Form Solution and Comparison for the One-Dimensional Orthorhombic Quasicrystal and Crystal Plate",
+      "meta": "Bhardwaj, A. and Roy, K. (2018) • 13th WCCM, New York City (USA), July 22-27, 2018"
+    },
+    {
+      "title": "Application of response surface-based model updating in damage identification using dynamic responses",
+      "meta": "Anjneya, K. and Roy, K. (2018) • SEC2018, Jadavpur University, India, Dec 19–21, 2018"
+    },
+    {
+      "title": "Damage Identification in Beam-Type Structures using Effect of First-Order Perturbation on Eigen Properties",
+      "meta": "Faridi, M. A., Roy, K. and Singhal, V. (2018) • SEE 2018, IIT Roorkee, India, Dec 20–22, 2018"
+    },
+    {
+      "title": "Reliability of RSM Towards Damage Identification in a Six-Storey Shear Building using Vibrational Parameters",
+      "meta": "Anjneya, K. and Roy, K. (2019) • RACE2019, NIT Patna, India, June 6–7, 2019"
+    },
+    {
+      "title": "Extraction of Damage Information in Presence of Parametric Uncertainty using Dimensionality Reduction",
+      "meta": "Chowdhury, P. K., Anjneya, K. and Roy, K. (2019) • ESREL, Hannover, Germany, Sept 2019"
+    },
+    {
+      "title": "Uncertainty Propagation in Estimated Structural Parameters owing to Univariate Uncertain Parameter using RSM and PDEM",
+      "meta": "Anjneya, K., Grover, D. and Roy, K. (2019) • ICCMS2019, IIT Mandi, India, Dec 11–13, 2019"
+    },
+    {
+      "title": "Structural Damage Quantification Using Flexibility Matrix Based Approach",
+      "meta": "Das, S. and Roy, K. (2020) • ICRACEM 2020, IIT Kharagpur, India, Sept 4-6, 2020"
+    },
+    {
+      "title": "Spectral Element Method for Damage Localization in Non-Uniform Structures with Parametric Uncertainty",
+      "meta": "Chaudhary, P. K., Anjneya, K. and Roy, K. (2020) • ICCSTE 2020, Ottawa, Canada, Nov 12-14, 2020"
+    },
+    {
+      "title": "Seismic Response of Adjacent Building Structure connected with Superelastic Damper: Comparison with Yield Damper",
+      "meta": "Gur, S., Singh, P. and Roy, K. (2020) • EURODYN 2020, Athens, Greece, Nov 23–26, 2020"
+    },
+    {
+      "title": "Experimental Investigation for Quantifying Damage Considering Soil-Structure Interaction Effect on a Small-scale Model",
+      "meta": "Das, S., Baghel, A., Grover, D. and Roy, K. (2020) • Symposium in Earthquake Engineering, Dec 2020"
+    },
+    {
+      "title": "Seismic Performance of Coupled Buildings Connected by Yield and SMA Dampers",
+      "meta": "Singh, P., Gur, S. and Roy, K. (2021) • SEC2021, MNIT Jaipur, India, Dec 19-22, 2021"
+    },
+    {
+      "title": "Performance evaluation of a damage indicator using strain, acceleration and displacement-based bridge weigh-in-motion",
+      "meta": "Paul, D. and Roy, K. (2022) • ICAMMCS-2022, BITS Pilani, India, March 19-21, 2022"
+    },
+    {
+      "title": "FRF-based experimental investigation of multiple damage quantification in a shear building",
+      "meta": "Das, S. and Roy, K. (2022) • STASDM, IIT Guwahati, India, June 23-24, 2022"
+    },
+    {
+      "title": "Propagation of Epistemic Uncertainty in Modal Parameters and Its Influence on Damage",
+      "meta": "Das, S. and Roy, K. (2023) • COMPDYN 2023, Athens, Greece, June 12-14, 2023"
+    },
+    {
+      "title": "Performance of a damage sensitive parameter obtained from different response-based bridge weigh-in-motion",
+      "meta": "Paul, D. and Roy, K. (2022) • CST-2022, Montpellier, France, August 23-25, 2022"
+    },
+    {
+      "title": "Experimental investigation for quantifying damage considering soil-structure interaction effect on a smallscale model",
+      "meta": "Das, S., Baghel, A., Grover, D. and Roy, K. (2022) • 17SEE, IIT Roorkee, India, Nov 14-17, 2022"
+    },
+    {
+      "title": "A novel damage indicator evolved from the Poincaré map for localization of seismic damage in a structure with nonlinear breathing crack",
+      "meta": "Ganguly, S. and Roy, K. (2022) • 17 SEE, IIT Roorkee, India, Nov 14-17, 2022"
+    },
+    {
+      "title": "Uncertainty propagation in modal parameters and its influence on damage quantification in shear buildings using fundamental mode",
+      "meta": "Das, S. and Roy, K. (2023) • SEC 2023, VNIT Nagpur, India, Dec 7-9, 2023"
+    },
+    {
+      "title": "Reliability of Estimated Damage Quantity in Presence of Material and Measurement Uncertainty",
+      "meta": "Ganguly, S. and Roy, K. (2024) • Procedia Structural Integrity"
+    },
+    {
+      "title": "Numerical investigation on the influence of soil-structure interaction in damage quantification of shear buildings",
+      "meta": "Das, S., Gautam, P. and Roy, K. (2024) • 8ICRAGEE, IIT Guwahati, India, Dec 11-14, 2024"
+    }
+  ]
+}
